@@ -1,0 +1,9 @@
+# Ignore large data files
+*.pkl
+*.csv
+
+# Ignore Python's cache
+__pycache__/
+
+# Ignore Streamlit's cache
+.cache/
